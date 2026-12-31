@@ -22,3 +22,6 @@ Verify your installation:
 
 ```bash
 python --version
+
+HAPPY 2027 YEAR NEW YAY
+1st commit of 2027
